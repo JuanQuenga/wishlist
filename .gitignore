@@ -9,3 +9,7 @@ out/
 
 .clerk/
 work/
+
+.open-next/
+.wrangler/
+.dev.vars*
